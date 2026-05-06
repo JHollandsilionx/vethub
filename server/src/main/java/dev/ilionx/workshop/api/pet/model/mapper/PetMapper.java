@@ -23,6 +23,10 @@ public abstract class PetMapper {
         source = "owner.id",
         target = "ownerId"
     )
+    @Mapping(
+        expression = "java(pet.getOwner().getFirstName() + \" \" + pet.getOwner().getLastName())",
+        target = "ownerName"
+    )
     public abstract PetResponse toResponse(Pet pet);
 
     public abstract List<PetResponse> toResponseList(List<Pet> pets);

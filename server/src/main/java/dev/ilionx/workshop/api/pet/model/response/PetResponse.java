@@ -50,6 +50,13 @@ public class PetResponse {
     )
     private Integer ownerId;
 
+    @Schema(
+        description = "The owner's full name",
+        example = "George Franklin",
+        requiredMode = Schema.RequiredMode.REQUIRED
+    )
+    private String ownerName;
+
     @Schema(description = "The pet's visits")
     private List<VisitSummaryResponse> visits;
 }

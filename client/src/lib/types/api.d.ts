@@ -772,6 +772,11 @@ export interface components {
              * @example 1
              */
             ownerId: number;
+            /**
+             * @description The owner's full name
+             * @example George Franklin
+             */
+            ownerName: string;
             /** @description The pet's visits */
             visits?: components["schemas"]["VisitSummaryResponse"][];
         };
